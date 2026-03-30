@@ -1,0 +1,5 @@
+# tambahan umum
+node_modules/
+.env
+*.log
+data/
